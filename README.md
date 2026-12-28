@@ -1,11 +1,11 @@
-Hello! My name is Rachael Johnson and welcome to my data portfolio. I am a Biopsychology and Film and Media Studies senior at Tufts University interested in health, behavioral science, human-computer interaction and data analytics. I use statistical and computational methods to investigate how people interact with technology and their environments with the goal of informing more accessible, healthy, and user-centered digital products and systems.
+Hello! My name is Rachael Johnson and I am a Biopsychology and Film and Media Studies senior at Tufts University. My current interests strongly relate to health, behavioral science, data analytics and digital technology. Building upon my academic experience with scientific research, I am excited to strengthen my statistical and computational skills in a professional context by using quantitative methods to investigate how people interact with technology and their environments. Ultimately, I aim for my work to effectively leverage research, data, and emerging tech to inform healthier and more user-centered digital products and systems.
 
 ## Technical skills:
 - **Programming** (Python, R, SQL)
 - **Data analysis** (numpy, pandas, scikit-learn, Excel)
 - **Statistics** (Experimental design, descriptive statistics, hypothesis testing, regression, model fitting)
 - **Data visualization** (Matplotlib, Seaborn, Excel, Tableau)
-- **Machine learning** (feature engineering, train/test splitting, classification, regression, model evaluation)
+- **Machine learning** (feature engineering, train/test splitting, classification, linear regression, logistic regression, model evaluation)
 
 ## All Projects:
 
@@ -33,6 +33,7 @@ Hello! My name is Rachael Johnson and welcome to my data portfolio. I am a Biops
 
 - Completion of [CS50: Introduction to Programming with Python](https://certificates.cs50.io/16f2c5c8-d96d-4979-badb-9e39a2f4f07f.pdf?size=letter) (Dec 2025)
 
+
 ## About
 My academic background is in Biopsychology and Film and Media Studies. I study **psychology**, like the brain and human behavior, as well as **media and technology**, like the news, radio, TV, film, music, apps and more and the impact that it has on individuals, culture and society. 
 
@@ -40,7 +41,7 @@ The entertainment, media and user-centered tech industries rely heavily on under
 
 By conducting experiments and running studies, scientists can visualize and interpret the **health** or **behavioral** implications of certain content, products, platforms or services. Psychology and neuroscience research can also help digital tech professionals better understand how human brains are affected by an ever-present influence of content and media and how it shapes our social and emotional understanding of the world.
 
-I aim to combine my background in **biopsychology** with a strong foundation in **data science and analytics** to conduct scientific research that informs better **products, services and user experiences.** By investigating human-computer interaction and media technology with cognitive and behavioral science, my goal is to help design digital technology that promotes **accessibility, health and well-being.**
+I aim to combine my background in **biopsychology** with a strong foundation in **data science and analytics** to integrate scientific research into tech design and development. By investigating human-computer interaction and media environments with cognitive and behavioral science, my goal is to help design digital technology that promotes **accessibility, health and well-being.**
 
 Please feel free to contact me below!
 
